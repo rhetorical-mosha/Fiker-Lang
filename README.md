@@ -2,7 +2,7 @@
 
 Fiker is a small language for reasoning. You write statements, one to a line, and ask questions or draw conclusions. Fiker answers each line and shows the proof step by step, naming the lines it used. When a conclusion does not follow, it refuses it and gives a counterexample.
 
-Programs use Arabic letters. Every answer and error message is in Urdu.
+Programs use Arabic letters and are read from right to left, sums too: in the examples below, ten divided by three has the ten on the right. Every answer and error message is in Urdu.
 
 ## Run it
 
