@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>misal</title>
+<style>
+:root { color-scheme: light dark; --page: #fbfaf7; --ink: #1d1f24; --soft: #666b75; --rule: #dedbd2; --wash: #fbeae7;
+        --good: #17683a; --bad: #a92a1c; --open: #855300; --told: #1f55a5; }
+@media (prefers-color-scheme: dark) {
+  :root { --page: #15171b; --ink: #eceae4; --soft: #a0a5af; --rule: #32363e; --wash: #35201d;
+          --good: #71cc93; --bad: #ff9d8c; --open: #e9b45c; --told: #93bbff; } }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 44rem; padding: 1.25rem 1rem 3rem; background: var(--page); color: var(--ink);
+       font: 1rem/1.9 "Noto Naskh Arabic", "Noto Sans Arabic", "Geeza Pro", Tahoma, Arial, sans-serif;
+       overflow-wrap: break-word; }
+h1 { margin: 0; font-size: 1rem; font-weight: 400; color: var(--soft); }
+.headline { margin: 0; font-size: 1.6rem; font-weight: 700; line-height: 1.6; }
+.total { margin: 0 0 1.25rem; } .total span { white-space: nowrap; }
+.good b, b.good { color: var(--good); } .bad b, b.bad { color: var(--bad); }
+.open b, b.open { color: var(--open); } .told b, b.told { color: var(--told); }
+.plain b, b.plain { color: var(--soft); font-weight: 400; }
+a { color: inherit; text-underline-offset: .3em; }
+.row, .names { padding: .6rem .5rem; border-top: 1px solid var(--rule); scroll-margin-top: .5rem; }
+.line { display: flex; gap: .5rem; align-items: baseline; }
+.row.bad { background: var(--wash); }
+.number, small, summary, .role { color: var(--soft); font-size: .875rem; } small { display: inline-block; }
+.number { flex: 0 0 1.75rem; } .word { flex: none; }
+.code { flex: 1; font-family: "Noto Naskh Arabic", "Scheherazade New", Amiri, "Geeza Pro", "Traditional Arabic", serif;
+        font-size: 1.35rem; line-height: 2; }
+.code u { text-decoration: underline wavy var(--bad) 2px; text-underline-offset: .35em; }
+.more { margin-inline-start: 2.25rem; } .more p { margin: 0 0 .35rem; }
+.value { font-size: 1.5rem; font-weight: 700; color: var(--told); }
+summary { cursor: pointer; padding: .35rem 0; }
+ol, ul { margin: 0; padding-inline-start: 1.5rem; } li { padding-bottom: .3rem; } li::marker { color: var(--soft); }
+@media print { .row { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<h1><bdi>misal</bdi></h1>
+<p class="headline">سطر <a href="#line-13">13</a>، <a href="#line-24">24</a> اور <a href="#line-25">25</a> ٹھیک نہیں۔</p>
+<p class="total"><span>9 <b class="plain">قبول</b></span>، <span>4 <b class="good">ثابت</b></span>، <span>4 <b class="good">ہاں</b></span>، <span>1 <b class="told">نہیں</b></span>، <span>2 <b class="told">قیمت</b></span>، <span>1 <b class="open">معلوم نہیں</b></span>، <span>1 <b class="bad">رد</b></span>، <span>2 <b class="bad">ایرر</b></span></p>
+<section class="row plain" id="line-1"><div class="line"><span class="number">1</span><span class="code">بشرٌ : حييٌ + نطقٌ</span><span class="word"><span class="role">تعریف</span> <b>قبول</b></span></div></section>
+<section class="row plain" id="line-2"><div class="line"><span class="number">2</span><span class="code">كللُ حييٍ جسمٌ</span><span class="word"><span class="role">حکم</span> <b>قبول</b></span></div></section>
+<section class="row plain" id="line-3"><div class="line"><span class="number">3</span><span class="code">كللُ حجرٍ ليسَ حييً</span><span class="word"><span class="role">حکم</span> <b>قبول</b></span></div></section>
+<section class="row plain" id="line-5"><div class="line"><span class="number">5</span><span class="code">&#x27;سقراط&#x27; بشرٌ</span><span class="word"><span class="role">حکم</span> <b>قبول</b></span></div></section>
+<section class="row good" id="line-6"><div class="line"><span class="number">6</span><span class="code">إذنْ &#x27;سقراط&#x27; جسمٌ</span><span class="word"><span class="role">نتیجہ</span> <b>ثابت</b></span></div><div class="more"><p>یعنی &#x27;سقراط&#x27; جسم ہے</p><details open><summary>دلیل، 5 قدم</summary><ol><li>&#x27;سقراط&#x27; بشر ہے <small>سطر 5</small></li><li>اگر &#x27;سقراط&#x27; بشر ہے تو &#x27;سقراط&#x27; حيي ہے <small>سطر 1، قاعدہ 1</small></li><li>&#x27;سقراط&#x27; حيي ہے <small>قاعدہ 2، قدم 1 اور 2</small></li><li>اگر &#x27;سقراط&#x27; حيي ہے تو &#x27;سقراط&#x27; جسم ہے <small>سطر 2، قاعدہ 1</small></li><li>&#x27;سقراط&#x27; جسم ہے <small>قاعدہ 2، قدم 3 اور 4</small></li></ol></details></div></section>
+<section class="row good" id="line-8"><div class="line"><span class="number">8</span><span class="code">&#x27;سقراط&#x27; جسمٌ ؟</span><span class="word"><span class="role">سوال</span> <b>ہاں</b></span></div><div class="more"><p>کیا &#x27;سقراط&#x27; جسم ہے؟</p><details open><summary>دلیل، 5 قدم</summary><ol><li>&#x27;سقراط&#x27; بشر ہے <small>سطر 5</small></li><li>اگر &#x27;سقراط&#x27; بشر ہے تو &#x27;سقراط&#x27; حيي ہے <small>سطر 1، قاعدہ 1</small></li><li>&#x27;سقراط&#x27; حيي ہے <small>قاعدہ 2، قدم 1 اور 2</small></li><li>اگر &#x27;سقراط&#x27; حيي ہے تو &#x27;سقراط&#x27; جسم ہے <small>سطر 2، قاعدہ 1</small></li><li>&#x27;سقراط&#x27; جسم ہے <small>قاعدہ 2، قدم 3 اور 4</small></li></ol></details></div></section>
+<section class="row told" id="line-9"><div class="line"><span class="number">9</span><span class="code">&#x27;سقراط&#x27; حجرٌ ؟</span><span class="word"><span class="role">سوال</span> <b>نہیں</b></span></div><div class="more"><p>کیا &#x27;سقراط&#x27; حجر ہے؟</p><details open><summary>دلیل، 5 قدم</summary><ol><li>&#x27;سقراط&#x27; بشر ہے <small>سطر 5</small></li><li>اگر &#x27;سقراط&#x27; بشر ہے تو &#x27;سقراط&#x27; حيي ہے <small>سطر 1، قاعدہ 1</small></li><li>&#x27;سقراط&#x27; حيي ہے <small>قاعدہ 2، قدم 1 اور 2</small></li><li>اگر &#x27;سقراط&#x27; حجر ہے تو &#x27;سقراط&#x27; حيي نہیں ہے <small>سطر 3، قاعدہ 1</small></li><li>&#x27;سقراط&#x27; حجر نہیں ہے <small>قاعدہ 2، قدم 3 اور 4</small></li></ol></details></div></section>
+<section class="row open" id="line-10"><div class="line"><span class="number">10</span><span class="code">&#x27;سقراط&#x27; (أبوٌ) &#x27;زيد&#x27; ؟</span><span class="word"><span class="role">سوال</span> <b>معلوم نہیں</b></span></div><div class="more"><p>کیا &#x27;سقراط&#x27; (أبو) &#x27;زيد&#x27; ہے؟</p><p>اوپر کی سطروں کے ساتھ یہ بات بھی ہو سکتی ہے اور اس کا الٹ بھی</p></div></section>
+<section class="row plain" id="line-12"><div class="line"><span class="number">12</span><span class="code">&#x27;زيد&#x27; جسمٌ</span><span class="word"><span class="role">حکم</span> <b>قبول</b></span></div></section>
+<section class="row bad" id="line-13"><div class="line"><span class="number">13</span><span class="code">إذنْ &#x27;زيد&#x27; بشرٌ</span><span class="word"><span class="role">نتیجہ</span> <b>رد</b></span></div><div class="more"><p>یعنی &#x27;زيد&#x27; بشر ہے</p><p>ہو سکتا ہے کہ اوپر کی سب سطریں سچ ہوں اور یہ نہ ہو۔ مثال: &#x27;زيد&#x27; بشر نہیں، حيي نہیں، نطق نہیں، جسم ہے، حجر نہیں؛ &#x27;سقراط&#x27; بشر ہے، حيي ہے، نطق ہے، جسم ہے، حجر نہیں</p></div></section>
+<section class="row plain" id="line-15"><div class="line"><span class="number">15</span><span class="code">فرضٌ س بشرٌ</span><span class="word"><span class="role">فرض</span> <b>قبول</b></span></div></section>
+<section class="row good" id="line-16"><div class="line"><span class="number">16</span><span class="code">إذنْ س حييٌ</span><span class="word"><span class="role">نتیجہ</span> <b>ثابت</b></span></div><div class="more"><p>یعنی س حيي ہے</p><p>پہلی شکل، پہلی ضرب (صغریٰ سطر 15، کبریٰ سطر 1)</p><details open><summary>دلیل، 3 قدم</summary><ol><li>س بشر ہے <small>سطر 15</small></li><li>اگر س بشر ہے تو س حيي ہے <small>سطر 1، قاعدہ 1</small></li><li>س حيي ہے <small>قاعدہ 2، قدم 1 اور 2</small></li></ol></details></div></section>
+<section class="row good" id="line-17"><div class="line"><span class="number">17</span><span class="code">إذنْ س جسمٌ</span><span class="word"><span class="role">نتیجہ</span> <b>ثابت</b></span></div><div class="more"><p>یعنی س جسم ہے</p><p>پہلی شکل، پہلی ضرب (صغریٰ سطر 16، کبریٰ سطر 2)</p><details open><summary>دلیل، 3 قدم</summary><ol><li>س حيي ہے <small>سطر 16</small></li><li>اگر س حيي ہے تو س جسم ہے <small>سطر 2، قاعدہ 1</small></li><li>س جسم ہے <small>قاعدہ 2، قدم 1 اور 2</small></li></ol></details><p>ثبوت ختم۔ اب ثابت ہے: ہر س: اگر س بشر ہے تو س جسم ہے</p></div></section>
+<section class="row good" id="line-18"><div class="line"><span class="number">18</span><span class="code">كللُ بشرٍ جسمٌ ؟</span><span class="word"><span class="role">سوال</span> <b>ہاں</b></span></div><div class="more"><p>کیا ہر س: اگر س بشر ہے تو س جسم ہے؟</p><p>پہلی شکل، پہلی ضرب (صغریٰ سطر 1، کبریٰ سطر 2)</p><details open><summary>دلیل، 7 قدم</summary><ol><li>س بشر ہے <small>مان لیا</small></li><li>اگر س بشر ہے تو س حيي ہے <small>سطر 1، قاعدہ 1</small></li><li>س حيي ہے <small>قاعدہ 2، قدم 1 اور 2</small></li><li>اگر س حيي ہے تو س جسم ہے <small>سطر 2، قاعدہ 1</small></li><li>س جسم ہے <small>قاعدہ 2، قدم 3 اور 4</small></li><li>اگر س بشر ہے تو س جسم ہے <small>قاعدہ 4، قدم 1 مان کر 5 نکلا</small></li><li>ہر س: اگر س بشر ہے تو س جسم ہے <small>قاعدہ 5، قدم 6</small></li></ol></details></div></section>
+<section class="row told" id="line-20"><div class="line"><span class="number">20</span><span class="code">2 + 3 × 4 ؟</span><span class="word"><span class="role">سوال</span> <b>قیمت</b></span></div><div class="more"><p><span class="value"><bdi dir="ltr">14</bdi></span></p><details open><summary>دلیل، 1 قدم</summary><ol><li>2 + 3 × 4 = 14 <small>حساب</small></li></ol></details></div></section>
+<section class="row told" id="line-21"><div class="line"><span class="number">21</span><span class="code">10 ÷ 3 ؟</span><span class="word"><span class="role">سوال</span> <b>قیمت</b></span></div><div class="more"><p><span class="value"><bdi dir="ltr">10/3</bdi></span> <small>تقریباً <bdi dir="ltr">3.3333</bdi></small></p><details open><summary>دلیل، 1 قدم</summary><ol><li>10 ÷ 3 = 10/3 <small>حساب</small></li></ol></details></div></section>
+<section class="row good" id="line-22"><div class="line"><span class="number">22</span><span class="code">2 + 3 = 5 ؟</span><span class="word"><span class="role">سوال</span> <b>ہاں</b></span></div><div class="more"><p>کیا 2 + 3 = 5؟</p><details open><summary>دلیل، 1 قدم</summary><ol><li>2 + 3 = 5 <small>حساب</small></li></ol></details></div></section>
+<section class="row bad" id="line-24"><div class="line"><span class="number">24</span><span class="code">&#x27;سقراط&#x27; ليسَ جسمً</span><span class="word"><span class="role"></span> <b>ایرر</b></span></div><div class="more"><p>یہ حکم سطر 1، 2 اور 5 کے خلاف ہے، سب ایک ساتھ سچ نہیں ہو سکتے۔ ان میں سے ایک بدلیں</p></div></section>
+<section class="row bad" id="line-25"><div class="line"><span class="number">25</span><span class="code"><u>بشرٌ</u> جسمٌ</span><span class="word"><span class="role"></span> <b>ایرر</b></span></div><div class="more"><p>ٹکڑا 1: «بشرٌ» سے پہلے كللُ نہیں ہے۔ پوری نوع کی بات ہے تو كللُ بشرٍ لکھیں، ایک کی ہے تو اس کا نام</p></div></section>
+<section class="row plain" id="line-27"><div class="line"><span class="number">27</span><span class="code">&#x27;حسن&#x27; كتبٌ وَ شعرٌ</span><span class="word"><span class="role">حکم</span> <b>قبول</b></span></div></section>
+<section class="row good" id="line-28"><div class="line"><span class="number">28</span><span class="code">&#x27;حسن&#x27; شعرٌ ؟</span><span class="word"><span class="role">سوال</span> <b>ہاں</b></span></div><div class="more"><p>کیا &#x27;حسن&#x27; شعر ہے؟</p><details open><summary>دلیل، 2 قدم</summary><ol><li>&#x27;حسن&#x27; كتب ہے اور &#x27;حسن&#x27; شعر ہے <small>سطر 27</small></li><li>&#x27;حسن&#x27; شعر ہے <small>گیٹ، قدم 1</small></li></ol></details></div></section>
+<section class="row plain" id="line-29"><div class="line"><span class="number">29</span><span class="code">&#x27;خالد&#x27; بشرٌ أوْ حجرٌ</span><span class="word"><span class="role">حکم</span> <b>قبول</b></span></div></section>
+<section class="row plain" id="line-30"><div class="line"><span class="number">30</span><span class="code">&#x27;خالد&#x27; ليسَ حجرً</span><span class="word"><span class="role">حکم</span> <b>قبول</b></span></div></section>
+<section class="row good" id="line-31"><div class="line"><span class="number">31</span><span class="code">إذنْ &#x27;خالد&#x27; بشرٌ</span><span class="word"><span class="role">نتیجہ</span> <b>ثابت</b></span></div><div class="more"><p>یعنی &#x27;خالد&#x27; بشر ہے</p><details open><summary>دلیل، 3 قدم</summary><ol><li>&#x27;خالد&#x27; بشر ہے یا &#x27;خالد&#x27; حجر ہے <small>سطر 29</small></li><li>&#x27;خالد&#x27; حجر نہیں ہے <small>سطر 30</small></li><li>&#x27;خالد&#x27; بشر ہے <small>قاعدہ 2، قدم 1 اور 2</small></li></ol></details></div></section>
+<details class="names"><summary>نام، 12</summary><ul><li>بشر: نوع، تعریف سطر 1 میں (حيي، نطق سے)</li><li>حيي: نوع، بنیادی لفظ</li><li>نطق: نوع، بنیادی لفظ</li><li>جسم: نوع، بنیادی لفظ</li><li>حجر: نوع، بنیادی لفظ</li><li>&#x27;سقراط&#x27;: فرد</li><li>أبو: نسبت، 2 فریق، بنیادی لفظ</li><li>&#x27;زيد&#x27;: فرد</li><li>&#x27;حسن&#x27;: فرد</li><li>كتب: نوع، بنیادی لفظ</li><li>شعر: نوع، بنیادی لفظ</li><li>&#x27;خالد&#x27;: فرد</li></ul></details>
+</body>
+</html>

@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+*.output.html
+!tests/misal.output.html
