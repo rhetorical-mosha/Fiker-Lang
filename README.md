@@ -1,12 +1,34 @@
-> **Fiker Lang 1.5** is in [`fiker-1.5/`](fiker-1.5/): the engine rewritten in C, plus the hand, which asks a person for what it does not know and saves it after checking. On the same 8,426 test programs it is about 30 times faster than the earlier Python version of Fiker (962 s against 32 s in total). This compares two Fiker engines; it does not mean Fiker is faster than Python the language. Build with `make -C fiker-1.5/src`. The description is in Urdu in [`fiker-1.5/README.md`](fiker-1.5/README.md). The rest of this page describes 1.0.
+# Fiker Lang 1.5
 
-# Fiker 1.0
+Fiker is a small language for reasoning. You write statements in Arabic words, ask questions, and get each answer in Urdu with its proof.
+
+Version 1.5 is in [`fiker-1.5/`](fiker-1.5/). The engine is written in C and comes with an algebra library. It also has the hand, which asks a person for what it does not know, checks it, and saves it after a yes.
+
+```
+make -C fiker-1.5/src
+fiker-1.5/src/fiker fiker-1.5/sample.txt     answer every line of a file
+fiker-1.5/src/fiker --version                show the version
+```
+
+The full description is in Urdu in [`fiker-1.5/README.md`](fiker-1.5/README.md).
+
+On the same 8,426 test programs, 1.5 is about 30 times faster than the earlier Python version of Fiker (962 s against 32 s in total). This compares two Fiker engines. It does not mean Fiker is faster than Python the language.
+
+## Licence
+
+Apache License 2.0, see [LICENSE](LICENSE).
+
+---
+
+## Fiker 1.0, the earlier Python version
+
+The Python files at the top of this repository are 1.0. The rest of this page describes them.
 
 Fiker is a small language for reasoning. You write statements, one to a line, and ask questions or draw conclusions. Fiker answers each line and shows the proof step by step, naming the lines it used. When a conclusion does not follow, it refuses it and gives a counterexample.
 
 Programs use Arabic letters and are read from right to left, sums too: in the examples below, ten divided by three has the ten on the right. Every answer and error message is in Urdu.
 
-## Run it
+### Run it
 
 You need Python 3.11 or newer. Nothing else has to be installed.
 
@@ -18,7 +40,7 @@ python fiker.py --version      show the version
 
 The first command also writes `sample.output.html`, a page with the same answers. On some systems the command is `python3`.
 
-## A first program
+### A first program
 
 This is `sample.txt`:
 
@@ -89,7 +111,7 @@ This is what Fiker prints:
 
 </div>
 
-## Main words and signs
+### Main words and signs
 
 Each answer below is the one Fiker gives to the last line of the example.
 
@@ -134,7 +156,7 @@ Things to know when writing:
 - Your own words have exactly three Arabic letters, and the last letter carries a vowel mark: <code dir="rtl">بشرٌ</code> normally, <code dir="rtl">بشرٍ</code> after <code dir="rtl">كللُ</code>, <code dir="rtl">بشرً</code> after <code dir="rtl">ليسَ</code>.
 - <code dir="rtl">ا ب ج د ه</code> are constants with one value. <code dir="rtl">س ص ع ش ض غ</code> are variables that stand for anything.
 
-## What 1.0 does not do
+### What 1.0 does not do
 
 - It does not solve equations or prove rules about all numbers. Those need an algebra library, which will come later, separately. Until then some messages name a file, `algebra.py`, that is not part of 1.0.
 - It has no geometry. That will also come later as a library.
@@ -142,13 +164,13 @@ Things to know when writing:
 - Its search for a proof has a fixed limit. Past it, the answer is <code dir="rtl">ابھی طے نہیں</code>, never a guess.
 - Messages are in Urdu only, and so are the comments in the source code.
 
-## Libraries
+### Libraries
 
 A library is one Python file that adds laws or relation words without changing the language. Fiker finds a library in its own folder, or in a folder beside it when the file has the folder's name, as in `algebra/algebra.py`. It runs a library when a program needs it, so keep only libraries you trust there.
 
 [`skills/extend-fiker/SKILL.md`](skills/extend-fiker/SKILL.md) is a guide for AI assistants, and for people, on adding a library, a word or a sign. It comes with a small working library.
 
-## How it works
+### How it works
 
 Seven files, each one stage: `lexer.py`, `parser.py`, `resolver.py`, `elaborator.py`, `kernel.py`, `evaluator.py`, `output.py`. Keep them in one folder. The kernel holds the rules of proof, and it checks every step again before an answer is shown.
 
@@ -161,6 +183,6 @@ python -m unittest discover -s skills/extend-fiker/example
 
 Tests that need the algebra library are skipped while it is absent.
 
-## Licence
+### Licence
 
 Apache License 2.0, see [LICENSE](LICENSE). Copyright 2026 The Fiker Lang Authors. The licence covers the code. It does not give permission to use the name Fiker as a trademark.
