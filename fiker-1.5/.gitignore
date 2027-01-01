@@ -1,0 +1,5 @@
+src/fiker
+src/algebra.so
+*.output.html
+__pycache__/
+*.pyc

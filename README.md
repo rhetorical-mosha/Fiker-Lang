@@ -1,3 +1,5 @@
+> **Fiker Lang 1.5** is in [`fiker-1.5/`](fiker-1.5/): the engine rewritten in C, plus the hand, which asks a person for what it does not know and saves it after checking. On the same 8,426 test programs it is about 30 times faster than the earlier Python version of Fiker (962 s against 32 s in total). This compares two Fiker engines; it does not mean Fiker is faster than Python the language. Build with `make -C fiker-1.5/src`. The description is in Urdu in [`fiker-1.5/README.md`](fiker-1.5/README.md). The rest of this page describes 1.0.
+
 # Fiker 1.0
 
 Fiker is a small language for reasoning. You write statements, one to a line, and ask questions or draw conclusions. Fiker answers each line and shows the proof step by step, naming the lines it used. When a conclusion does not follow, it refuses it and gives a counterexample.
